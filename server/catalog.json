@@ -1,0 +1,590 @@
+{
+  "categories": [
+    {
+      "id": "plats",
+      "fr": "Plats",
+      "ar": "الأطباق"
+    },
+    {
+      "id": "salades",
+      "fr": "Salades",
+      "ar": "السلطات"
+    },
+    {
+      "id": "grillades",
+      "fr": "Grillades",
+      "ar": "الشواء"
+    },
+    {
+      "id": "pizzas",
+      "fr": "Pizzas",
+      "ar": "بيتزا"
+    },
+    {
+      "id": "sandwichs",
+      "fr": "Sandwichs",
+      "ar": "سندويتش"
+    },
+    {
+      "id": "boissons",
+      "fr": "Boissons",
+      "ar": "مشروبات"
+    }
+  ],
+  "products": [
+    {
+      "id": "carte-01",
+      "category": "plats",
+      "fr": "Mélange frites omelette",
+      "ar": "ميلونج فريت اوملات",
+      "price": 350,
+      "image": "/assets/carte-01.webp",
+      "extras": []
+    },
+    {
+      "id": "melange",
+      "category": "plats",
+      "fr": "Mélange",
+      "ar": "ميلونج",
+      "price": 300,
+      "image": "/assets/melange.webp",
+      "extras": [
+        {
+          "id": "oeuf",
+          "fr": "Œuf",
+          "ar": "بيض",
+          "price": 50
+        }
+      ]
+    },
+    {
+      "id": "melange-oeuf",
+      "category": "plats",
+      "fr": "Mélange avec œuf",
+      "ar": "ميلونج + بيض",
+      "price": 350,
+      "image": "/assets/melange-oeuf.webp",
+      "extras": []
+    },
+    {
+      "id": "melange-familial",
+      "category": "plats",
+      "fr": "Mélange familial",
+      "ar": "ميلونج عائلي",
+      "price": 600,
+      "image": "/assets/melange-familial.webp",
+      "extras": [
+        {
+          "id": "oeuf",
+          "fr": "Œuf",
+          "ar": "بيض",
+          "price": 100
+        }
+      ]
+    },
+    {
+      "id": "carte-05",
+      "category": "plats",
+      "fr": "Frites omelette",
+      "ar": "فريت اوملات",
+      "price": 200,
+      "image": "/assets/carte-05.webp",
+      "extras": []
+    },
+    {
+      "id": "demi-melange",
+      "category": "plats",
+      "fr": "Demi mélange",
+      "ar": "نصف ميلونج",
+      "price": 250,
+      "image": "/assets/demi-melange.webp",
+      "extras": []
+    },
+    {
+      "id": "frites",
+      "category": "plats",
+      "fr": "Frites",
+      "ar": "فريت",
+      "price": 200,
+      "image": "/assets/frites.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-08",
+      "category": "plats",
+      "fr": "Frites grand plat",
+      "ar": "فريت عائلي",
+      "price": 400,
+      "image": "/assets/carte-08.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-09",
+      "category": "plats",
+      "fr": "Riz marrénata",
+      "ar": "أرز ماريناتا",
+      "price": 300,
+      "image": "/assets/carte-09.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-10",
+      "category": "plats",
+      "fr": "Demi frites",
+      "ar": "نصف فريت",
+      "price": 100,
+      "image": "/assets/carte-10.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-11",
+      "category": "plats",
+      "fr": "Camembert grillé",
+      "ar": "كمامبر مشوي",
+      "price": 750,
+      "image": "/assets/carte-11.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-12",
+      "category": "plats",
+      "fr": "Frites 2 oeufs",
+      "ar": "فريت 2 بيض",
+      "price": 250,
+      "image": "/assets/carte-12.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-13",
+      "category": "salades",
+      "fr": "Hmis",
+      "ar": "حميس",
+      "price": 150,
+      "image": "/assets/carte-13.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-14",
+      "category": "salades",
+      "fr": "Frites salade",
+      "ar": "سلطة فريت",
+      "price": 200,
+      "image": "/assets/carte-14.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-15",
+      "category": "salades",
+      "fr": "Salade Complète",
+      "ar": "سلطة كاملة",
+      "price": 250,
+      "image": "/assets/carte-15.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-16",
+      "category": "salades",
+      "fr": "Salade simple",
+      "ar": "سلطة",
+      "price": 200,
+      "image": "/assets/carte-16.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-17",
+      "category": "salades",
+      "fr": "Salade césar",
+      "ar": "سلطة سيزار",
+      "price": 450,
+      "image": "/assets/carte-17.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-18",
+      "category": "salades",
+      "fr": "Zitoun",
+      "ar": "زيتون",
+      "price": 100,
+      "image": "/assets/carte-18.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-19",
+      "category": "grillades",
+      "fr": "Caille",
+      "ar": "سمان",
+      "price": 200,
+      "image": "/assets/carte-19.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-20",
+      "category": "grillades",
+      "fr": "Escalope de poulet",
+      "ar": "اسكالوب",
+      "price": 350,
+      "image": "/assets/carte-20.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-21",
+      "category": "grillades",
+      "fr": "Kebab viande",
+      "ar": "كباب لحم",
+      "price": 200,
+      "image": "/assets/carte-21.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-22",
+      "category": "grillades",
+      "fr": "Kebab fromage",
+      "ar": "كباب فروماج",
+      "price": 150,
+      "image": "/assets/carte-22.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-23",
+      "category": "grillades",
+      "fr": "Merguez",
+      "ar": "مرقاز",
+      "price": 250,
+      "image": "/assets/carte-23.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-24",
+      "category": "grillades",
+      "fr": "Chich taouk",
+      "ar": "شيش طاووق",
+      "price": 100,
+      "image": "/assets/carte-24.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-25",
+      "category": "grillades",
+      "fr": "Noisette",
+      "ar": "نوازات",
+      "price": 750,
+      "image": "/assets/carte-25.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-26",
+      "category": "grillades",
+      "fr": "Côte",
+      "ar": "كوت",
+      "price": 750,
+      "image": "/assets/carte-26.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-27",
+      "category": "grillades",
+      "fr": "Tranche d’escalope",
+      "ar": "مشطة اسكالوب",
+      "price": 200,
+      "image": "/assets/carte-27.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-28",
+      "category": "grillades",
+      "fr": "Foie à la turque",
+      "ar": "كبدة تركية",
+      "price": 200,
+      "image": "/assets/carte-28.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-29",
+      "category": "grillades",
+      "fr": "Kofta",
+      "ar": "كفتة",
+      "price": 250,
+      "image": "/assets/carte-29.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-30",
+      "category": "grillades",
+      "fr": "Cœur",
+      "ar": "قلب",
+      "price": 650,
+      "image": "/assets/carte-30.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-31",
+      "category": "grillades",
+      "fr": "Kebab poulet",
+      "ar": "كباب دجاج",
+      "price": 150,
+      "image": "/assets/carte-31.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-32",
+      "category": "grillades",
+      "fr": "Melfouf",
+      "ar": "ملفوف",
+      "price": 100,
+      "image": "/assets/carte-32.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-33",
+      "category": "grillades",
+      "fr": "Entrecôte",
+      "ar": "اونتركوت",
+      "price": 650,
+      "image": "/assets/carte-33.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-34",
+      "category": "grillades",
+      "fr": "Zelif grillé",
+      "ar": "زليف مشوي",
+      "price": 2200,
+      "image": "/assets/carte-34.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-35",
+      "category": "grillades",
+      "fr": "Steak",
+      "ar": "ستاك",
+      "price": 500,
+      "image": "/assets/carte-35.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-36",
+      "category": "grillades",
+      "fr": "Brochette de foie",
+      "ar": "كبدة بروشات",
+      "price": 120,
+      "image": "/assets/carte-36.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-37",
+      "category": "grillades",
+      "fr": "Cuisse marinée",
+      "ar": "كويس",
+      "price": 350,
+      "image": "/assets/carte-37.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-38",
+      "category": "grillades",
+      "fr": "Rognon",
+      "ar": "رونيو",
+      "price": 600,
+      "image": "/assets/carte-38.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-39",
+      "category": "grillades",
+      "fr": "Gigot d'agneau",
+      "ar": "فخذ خروف",
+      "price": 2200,
+      "image": "/assets/carte-39.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-40",
+      "category": "grillades",
+      "fr": "Dorade grillée",
+      "ar": "دوراد مشوي",
+      "price": 900,
+      "image": "/assets/carte-40.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-41",
+      "category": "grillades",
+      "fr": "Sardines frites",
+      "ar": "سردين مقلي",
+      "price": 400,
+      "image": "/assets/carte-41.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-42",
+      "category": "grillades",
+      "fr": "Sardines grillées",
+      "ar": "سردين مشوي",
+      "price": 400,
+      "image": "/assets/carte-42.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-43",
+      "category": "grillades",
+      "fr": "Escalope royal",
+      "ar": "اسكالوب روايال",
+      "price": 250,
+      "image": "/assets/carte-43.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-44",
+      "category": "grillades",
+      "fr": "Foie",
+      "ar": "كبدة",
+      "price": 750,
+      "image": "/assets/carte-44.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-45",
+      "category": "grillades",
+      "fr": "Ailes de poulet grillées",
+      "ar": "جناح دجاج مشوي",
+      "price": 500,
+      "image": "/assets/carte-45.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-46",
+      "category": "grillades",
+      "fr": "Kebab",
+      "ar": "كباب",
+      "price": 75,
+      "image": "/assets/carte-46.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-47",
+      "category": "pizzas",
+      "fr": "Pizza viande",
+      "ar": "بيتزا لحم",
+      "price": 500,
+      "image": "/assets/carte-47.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-48",
+      "category": "pizzas",
+      "fr": "Pizza royale",
+      "ar": "بيتزا روايال",
+      "price": 1200,
+      "image": "/assets/carte-48.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-49",
+      "category": "pizzas",
+      "fr": "Pizza thon",
+      "ar": "بيتزا تونة",
+      "price": 500,
+      "image": "/assets/carte-49.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-50",
+      "category": "pizzas",
+      "fr": "Pizza champignon",
+      "ar": "بيتزا فطر",
+      "price": 500,
+      "image": "/assets/carte-50.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-51",
+      "category": "pizzas",
+      "fr": "Pizza 3 fromages",
+      "ar": "بيتزا 3 فروماج",
+      "price": 600,
+      "image": "/assets/carte-51.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-52",
+      "category": "sandwichs",
+      "fr": "Tacos mixte",
+      "ar": "طاكوس ميكس",
+      "price": 500,
+      "image": "/assets/carte-52.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-53",
+      "category": "sandwichs",
+      "fr": "Tacos viande",
+      "ar": "طاكوس لحم",
+      "price": 500,
+      "image": "/assets/carte-53.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-54",
+      "category": "sandwichs",
+      "fr": "Tacos poulet",
+      "ar": "طاكوس دجاج",
+      "price": 500,
+      "image": "/assets/carte-54.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-55",
+      "category": "sandwichs",
+      "fr": "Burger viande",
+      "ar": "بيرجر لحم",
+      "price": 400,
+      "image": "/assets/carte-55.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-56",
+      "category": "sandwichs",
+      "fr": "Burger poulet",
+      "ar": "بيرجر دجاج",
+      "price": 350,
+      "image": "/assets/carte-56.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-57",
+      "category": "boissons",
+      "fr": "Soda 1 L",
+      "ar": "قازوز 1 ل",
+      "price": 150,
+      "image": "/assets/carte-57.webp",
+      "extras": []
+    },
+    {
+      "id": "eau",
+      "category": "boissons",
+      "fr": "Eau",
+      "ar": "ماء",
+      "price": 50,
+      "image": "/assets/eau.webp",
+      "extras": []
+    },
+    {
+      "id": "canette",
+      "category": "boissons",
+      "fr": "Canette",
+      "ar": "كانيطا",
+      "price": 100,
+      "image": "/assets/canette.webp",
+      "extras": []
+    },
+    {
+      "id": "carte-60",
+      "category": "boissons",
+      "fr": "Soda 33 cl",
+      "ar": "قازوز 33 سل",
+      "price": 50,
+      "image": "/assets/carte-60.webp",
+      "extras": []
+    }
+  ]
+}

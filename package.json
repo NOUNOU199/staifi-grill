@@ -1,0 +1,22 @@
+{
+  "name": "staifi-grill-v0",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "local": "node scripts/local.js",
+    "dev": "node --env-file-if-exists=.env server/index.js --demo",
+    "start": "node --env-file-if-exists=.env server/index.js",
+    "build": "node scripts/build.js"
+  },
+  "dependencies": {
+    "esbuild": "0.28.2",
+    "jsqr": "1.4.0",
+    "qrcode": "1.5.4",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
